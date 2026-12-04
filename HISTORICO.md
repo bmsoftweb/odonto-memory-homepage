@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.1.1 — 04/12/2026
+- Entrar, Começar agora, Criar minha conta e a logo levam para o app no novo endereço https://app.odontomemory.com.br (antes odonto-memory.bmsoft.com.br).
+
 ## 0.1.0 — 04/12/2026
 - Primeira versão da homepage do ODONTOmemory, no modelo da homepage da MedSimple, com a mesma logo e as cores do app.
 - Seções: topo com Entrar, apresentação com exemplo de questão, recursos, Cúspide IA, como funciona, criadores (Luis Carlos de Azevedo e Maria Cecília de Azevedo, com foto e currículo) e chamada final.
