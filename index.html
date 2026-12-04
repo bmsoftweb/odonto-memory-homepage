@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4b4772">
+<title>ODONTOmemory — estudos de odontologia</title>
+<meta name="description" content="Questões comentadas, flashcards com repetição espaçada, simulados, resumos e a Cúspide, tutora com IA. A plataforma de estudos de odontologia da BMsoft.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#15131f);--bg2:light-dark(#f5f1ea,#1c1a29);--card:light-dark(#ffffff,#1f1d2d);
+--ink:light-dark(#2a2840,#ece6dd);--mut:light-dark(#6e6a80,#a9a4bd);--line:light-dark(#e6ded4,#34304a);
+--pri:#4b4772;--acc:light-dark(#c76f95,#e6a6c0);--soft:light-dark(#f6e6ee,#2d2640);--ok:light-dark(#0f8a5f,#45d39b);--okbg:light-dark(#e7f6ef,#0f2e24)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.55 Jost,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+svg.dente{fill:#fff}
+
+/* topo */
+.top{position:sticky;top:0;z-index:10;background:var(--pri);color:#dcd8ea}
+.top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:20px;font-weight:600}
+.logo .ico{width:34px;height:34px;border-radius:10px;background:var(--acc);display:grid;place-items:center;flex:none}
+.logo .ico svg{width:20px;height:20px}
+.logo b{color:#e6a6c0}
+.top nav{display:flex;align-items:center;gap:22px;margin-left:auto;font-size:15px}
+.top nav a{text-decoration:none;opacity:.85}.top nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent;transition:filter .15s,background .15s}
+.btn.pri{background:var(--acc);color:#fff}.btn.pri:hover{filter:brightness(1.08)}
+.btn.sec{border-color:var(--line);color:var(--ink)}.btn.sec:hover{background:var(--bg2)}
+.top .btn{height:38px;padding:0 18px;border-color:#ffffff40;color:#fff}.top .btn:hover{background:#ffffff14}
+
+/* hero */
+.hero{background:var(--bg2);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:80px 0}
+.tag{display:inline-block;padding:4px 12px;border-radius:99px;background:var(--soft);color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.hero h1{font-size:clamp(38px,5vw,60px);line-height:1;letter-spacing:-.02em;margin:18px 0 0}
+.hero h1 span{color:var(--acc)}
+.hero p{font-size:18px;color:var(--mut);max-width:32rem;margin:18px 0 0}
+.acoes{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+/* mock da questão */
+.mock{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px -20px #4b477255;padding:22px}
+.abas{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.abas span{font-size:12px;font-weight:600;padding:5px 10px;border-radius:8px;background:var(--bg2);color:var(--mut)}
+.abas span.on{background:var(--pri);color:#fff}
+.q-topo{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+.q-tags{display:flex;gap:6px;margin:10px 0}
+.q-tags span{font-size:11px;font-weight:600;padding:3px 8px;border-radius:6px;background:var(--soft);color:var(--acc)}
+.mock .enun{font-size:15px;margin:0 0 14px}
+.alt{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;font-size:14px;margin-top:8px}
+.alt i{font-style:normal;font-weight:700;width:22px;height:22px;border-radius:6px;display:grid;place-items:center;background:var(--bg2);font-size:12px;flex:none}
+.alt em{margin-left:auto;font-style:normal;font-size:12px;color:var(--mut)}
+.alt.certa{border-color:var(--ok);background:var(--okbg)}.alt.certa i{background:var(--ok);color:#fff}
+
+/* seções */
+section{padding:88px 0}
+.cab{text-align:center;max-width:40rem;margin:0 auto 48px}
+.cab h2{font-size:clamp(30px,3.6vw,42px);line-height:1.1;letter-spacing:-.02em;margin:12px 0 0}
+.cab p{color:var(--mut);margin:12px 0 0;font-size:17px}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rec{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.rec .ic{width:42px;height:42px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:20px}
+.rec h3{margin:14px 0 4px;font-size:18px}
+.rec p{margin:0;color:var(--mut);font-size:14.5px}
+
+.ia{background:var(--pri);color:#ece6dd}
+.ia .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.ia h2{font-size:clamp(30px,3.6vw,42px);line-height:1.1;margin:12px 0 0}
+.ia p{color:#d4cfe6;font-size:17px}
+.ia .tag{background:#ffffff1a;color:#e6a6c0}
+.chat{display:flex;flex-direction:column;gap:10px}
+.msg{max-width:85%;padding:12px 16px;border-radius:16px;font-size:15px}
+.msg.eu{align-self:flex-end;background:#e6a6c0;color:#2a2840;border-bottom-right-radius:4px}
+.msg.ela{background:#ffffff14;border:1px solid #ffffff22;border-bottom-left-radius:4px}
+
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:p}
+.passo{padding:24px;border-radius:16px;background:var(--bg2)}
+.passo::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700}
+.passo h3{margin:14px 0 4px}.passo p{margin:0;color:var(--mut)}
+
+/* criadores */
+.criadores{background:var(--bg2)}
+.pessoas{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.pessoa{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;gap:20px;align-items:flex-start}
+.foto{width:120px;height:120px;border-radius:50%;background:var(--soft);color:var(--acc);display:grid;place-items:center;font-size:30px;font-weight:700;flex:none;object-fit:cover}
+.pessoa h3{margin:4px 0 2px;font-size:21px}
+.pessoa .papel{color:var(--acc);font-weight:600;font-size:14px}
+.pessoa .cv{color:var(--mut);font-size:14.5px;margin:10px 0 0}
+
+.final{text-align:center}
+.final h2{font-size:clamp(30px,3.6vw,42px);margin:0}
+.final p{color:var(--mut);margin:12px 0 28px;font-size:17px}
+
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer .logo{font-size:17px;color:var(--ink)}footer .logo b{color:var(--acc)}footer .logo .ico{width:28px;height:28px}footer .logo .ico svg{width:16px;height:16px}
+
+@media (max-width:900px){
+  .hero .wrap,.ia .wrap{grid-template-columns:1fr}
+  .grade{grid-template-columns:repeat(2,1fr)}
+  .passos,.pessoas{grid-template-columns:1fr}
+  .top nav a:not(.btn){display:none}
+}
+@media (max-width:520px){.grade{grid-template-columns:1fr}.pessoa{flex-direction:column}}
+</style>
+</head>
+<body>
+<!-- dente da logo: mesmo path do app (code/index.html) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="dente" viewBox="0 0 24 24"><path d="M7 3C4.5 3 3 5 3 8c0 3 1.5 5 2 8 .4 2.5 1 5 2.5 5 1.6 0 1.6-5 4.5-5s2.9 5 4.5 5c1.5 0 2.1-2.5 2.5-5 .5-3 2-5 2-8 0-3-1.5-5-4-5-2 0-3 1-5 1S9 3 7 3z"/></symbol></svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="https://odonto-memory.bmsoft.com.br"><span class="ico"><svg class="dente"><use href="#dente"/></svg></span><span><b>ODONTO</b>memory</span></a>
+    <nav>
+      <a href="#recursos">Recursos</a>
+      <a href="#cuspide">Cúspide IA</a>
+      <a href="#criadores">Criadores</a>
+      <a class="btn" href="https://odonto-memory.bmsoft.com.br">Entrar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="tag">Estudos de odontologia</span>
+        <h1>Aprenda de verdade.<br><span>Lembre na hora da prova.</span></h1>
+        <p>Questões comentadas, flashcards com repetição espaçada, simulados, resumos e a Cúspide, tutora com IA. Tudo num lugar só, do primeiro período à residência.</p>
+        <div class="acoes">
+          <a class="btn pri" href="https://odonto-memory.bmsoft.com.br">Começar agora</a>
+          <a class="btn sec" href="#recursos">Conheça os recursos</a>
+        </div>
+      </div>
+      <div class="mock" aria-label="Exemplo de questão no app">
+        <div class="abas"><span class="on">Questões</span><span>Flashcards</span><span>Simulados</span><span>Resumos</span><span>Cúspide IA</span></div>
+        <div class="q-topo"><span>Questão 03/20</span><span>ENADE</span></div>
+        <div class="q-tags"><span>Endodontia</span><span>Diagnóstico pulpar</span></div>
+        <p class="enun">Paciente relata dor espontânea, intensa e prolongada no dente 36, que piora ao deitar e persiste após o estímulo térmico. O diagnóstico mais provável é:</p>
+        <div class="alt"><i>A</i>Pulpite reversível<em>14%</em></div>
+        <div class="alt certa"><i>B</i>Pulpite irreversível sintomática<em>71%</em></div>
+        <div class="alt"><i>C</i>Necrose pulpar<em>9%</em></div>
+        <div class="alt"><i>D</i>Periodontite apical crônica<em>6%</em></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="recursos">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Recursos</span>
+        <h2>Tudo o que você precisa para estudar odontologia</h2>
+        <p>Pratique, revise no momento certo e acompanhe a sua evolução.</p>
+      </div>
+      <div class="grade">
+        <div class="rec"><div class="ic">📝</div><h3>Questões comentadas</h3><p>ENADE, residência, concursos, vestibular e Teste de Progresso, com comentário em cada alternativa.</p></div>
+        <div class="rec"><div class="ic">🧠</div><h3>Flashcards</h3><p>Repetição espaçada (SM-2): cada cartão volta exatamente quando você está prestes a esquecer.</p></div>
+        <div class="rec"><div class="ic">⏱️</div><h3>Simulados</h3><p>Monte provas por área e tempo e treine como no dia do exame.</p></div>
+        <div class="rec"><div class="ic">📚</div><h3>Resumos</h3><p>Conteúdo direto ao ponto para revisar antes da prova.</p></div>
+        <div class="rec"><div class="ic">💊</div><h3>Pílulas</h3><p>Conceitos curtos para estudar em poucos minutos, em qualquer lugar.</p></div>
+        <div class="rec"><div class="ic">📈</div><h3>Desempenho</h3><p>Acertos por área e assunto para saber exatamente onde focar.</p></div>
+        <div class="rec"><div class="ic">🗓️</div><h3>Cronograma</h3><p>Plano de estudos organizado até a data da sua prova.</p></div>
+        <div class="rec"><div class="ic">✨</div><h3>Cúspide IA</h3><p>Tutora com inteligência artificial que tira dúvidas a qualquer hora.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ia" id="cuspide">
+    <div class="wrap">
+      <div>
+        <span class="tag">Cúspide IA</span>
+        <h2>Uma tutora de odontologia sempre disponível</h2>
+        <p>Pergunte sobre qualquer assunto, peça explicações de uma questão ou um resumo rápido. A Cúspide responde na hora, no seu ritmo.</p>
+      </div>
+      <div class="chat" aria-label="Exemplo de conversa com a Cúspide">
+        <div class="msg eu">Qual a diferença entre pulpite reversível e irreversível?</div>
+        <div class="msg ela">Na reversível a dor é provocada e some logo após o estímulo. Na irreversível ela é espontânea, intensa e persiste depois do estímulo, muitas vezes piorando à noite.</div>
+        <div class="msg eu">E a conduta em cada caso?</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Como funciona</span>
+        <h2>Estude com método</h2>
+      </div>
+      <div class="passos">
+        <div class="passo"><h3>Pratique</h3><p>Resolva questões e simulados e leia os comentários de cada alternativa.</p></div>
+        <div class="passo"><h3>Revise</h3><p>Os flashcards trazem de volta o que você está prestes a esquecer.</p></div>
+        <div class="passo"><h3>Acompanhe</h3><p>Veja o seu desempenho por área e ajuste o cronograma.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="criadores" id="criadores">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Criadores</span>
+        <h2>Quem criou o ODONTOmemory</h2>
+      </div>
+      <div class="pessoas">
+        <article class="pessoa">
+          <img class="foto" src="luis-carlos.jpg" alt="Foto de Luis Carlos de Azevedo">
+          <div>
+            <h3>Luis Carlos de Azevedo</h3>
+            <span class="papel">CEO da BMsoft Sistemas</span>
+            <p class="cv">Empreendedor em tecnologia da informação há 30 anos. Graduado em Sistemas de Informação pela FURB e em Administração de Empresas pela UNIDAVI, onde também fez pós-graduação em Desenvolvimento Web.</p>
+          </div>
+        </article>
+        <article class="pessoa">
+          <img class="foto" src="maria-cecilia.jpg" alt="Foto de Maria Cecília de Azevedo">
+          <div>
+            <h3>Maria Cecília de Azevedo</h3>
+            <span class="papel">Cirurgiã-dentista e professora universitária</span>
+            <p class="cv">Mestre e especialista pela USP, com mais de 10 anos de experiência. Especialista em Odontologia Estética e Reabilitação, fundou a clínica Casa do Sorriso, em Lontras (SC). Produz conteúdo educativo de odontologia para mais de 130 mil seguidores no Instagram (<a href="https://www.instagram.com/dentista.mariacecilia/">@dentista.mariacecilia</a>) e participa de ações sociais pelo Brasil.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>Comece a estudar hoje</h2>
+      <p>Crie sua conta e tenha questões, flashcards e a Cúspide na palma da mão.</p>
+      <a class="btn pri" href="https://odonto-memory.bmsoft.com.br">Criar minha conta</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="https://odonto-memory.bmsoft.com.br"><span class="ico"><svg class="dente"><use href="#dente"/></svg></span><span><b>ODONTO</b>memory</span></a>
+    <span>© 2026 BMsoft. Todos os direitos reservados.</span>
+  </div>
+</footer>
+</body>
+</html>
