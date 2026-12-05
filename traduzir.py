@@ -63,6 +63,16 @@ T = {  # texto em português: (inglês, espanhol)
      '<h3>Cronograma</h3><p>Plan de estudios organizado hasta la fecha de tu examen.</p>'),
   'Tutora com inteligência artificial que tira dúvidas a qualquer hora.':
     ('An artificial intelligence tutor that answers your questions at any time.', 'Tutora con inteligencia artificial que resuelve dudas a cualquier hora.'),
+  '<span class="tag">Banco de questões</span>': ('<span class="tag">Question bank</span>', '<span class="tag">Banco de preguntas</span>'),
+  '<b>5.724</b> questões para praticar': ('<b>5,724</b> questions to practice', '<b>5.724</b> preguntas para practicar'),
+  'Questões de residência, vestibular, concursos, Teste de Progresso e ENADE, além de questões autorais.':
+    ('Questions from residency, university entrance and civil service exams, Progress Tests and ENADE (the Brazilian national exam), plus original questions.',
+     'Preguntas de residencia, exámenes de ingreso, oposiciones, Test de Progreso y ENADE (examen nacional de Brasil), además de preguntas propias.'),
+  '<b>2.502</b><span>Vestibular</span>': ('<b>2,502</b><span>Entrance exams</span>', '<b>2.502</b><span>Exámenes de ingreso</span>'),
+  '<b>2.444</b><span>Residência</span>': ('<b>2,444</b><span>Residency</span>', '<b>2.444</b><span>Residencia</span>'),
+  '<span>Concursos</span>': ('<span>Civil service</span>', '<span>Oposiciones</span>'),
+  '<span>Teste de Progresso</span>': ('<span>Progress Test</span>', '<span>Test de Progreso</span>'),
+  '<span>Autorais</span>': ('<span>Original</span>', '<span>Propias</span>'),
   'Uma tutora de odontologia sempre disponível': ('A dentistry tutor that is always available', 'Una tutora de odontología siempre disponible'),
   'Pergunte sobre qualquer assunto, peça explicações de uma questão ou um resumo rápido. A Cúspide responde na hora, no seu ritmo.':
     ('Ask about any topic, request an explanation of a question or a quick summary. Cúspide answers instantly, at your pace.',

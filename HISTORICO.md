@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.1.4 — 05/12/2026
+- Nova seção "Banco de questões" com o total de questões publicadas (5.724) e a divisão por origem: vestibular, residência, concursos, Teste de Progresso, ENADE e autorais, também em inglês e espanhol.
+- Link do `style.css` com a versão (`?v=0.1.4`), para o navegador não usar o visual antigo guardado ao trocar de idioma.
+
 ## 0.1.3 — 05/12/2026
 - Links para o app abrem no idioma da página: `?lang=pt`, `?lang=en` e `?lang=es` (o app guarda a escolha); `traduzir.py` já gera os links certos nas versões em inglês e espanhol.
 
