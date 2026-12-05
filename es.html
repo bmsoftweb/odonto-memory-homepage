@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4b4772">
+<title>ODONTOmemory — estudios de odontología</title>
+<meta name="description" content="Preguntas comentadas, flashcards con repetición espaciada, simulacros, resúmenes y Cúspide, tutora con IA. La plataforma de estudios de odontología de BMsoft.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="pt-BR" href="index.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="es" href="es.html">
+</head>
+<body>
+<!-- dente da logo: mesmo path do app (code/index.html) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="dente" viewBox="0 0 24 24"><path d="M7 3C4.5 3 3 5 3 8c0 3 1.5 5 2 8 .4 2.5 1 5 2.5 5 1.6 0 1.6-5 4.5-5s2.9 5 4.5 5c1.5 0 2.1-2.5 2.5-5 .5-3 2-5 2-8 0-3-1.5-5-4-5-2 0-3 1-5 1S9 3 7 3z"/></symbol>
+<symbol id="flag-br" viewBox="0 0 28 20"><rect width="28" height="20" fill="#009c3b"/><path d="M14 2.5 25.5 10 14 17.5 2.5 10z" fill="#ffdf00"/><circle cx="14" cy="10" r="4.6" fill="#002776"/></symbol>
+<symbol id="flag-us" viewBox="0 0 28 20"><rect width="28" height="20" fill="#fff"/><path d="M0 0h28v1.54H0zm0 3.08h28v1.54H0zm0 3.08h28V7.7H0zm0 3.08h28v1.54H0zm0 3.08h28v1.54H0zm0 3.08h28v1.54H0zm0 3.08h28V20H0z" fill="#b22234"/><rect width="12" height="10.77" fill="#3c3b6e"/></symbol>
+<symbol id="flag-es" viewBox="0 0 28 20"><rect width="28" height="20" fill="#aa151b"/><rect y="5" width="28" height="10" fill="#f1bf00"/></symbol></svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="https://app.odontomemory.com.br"><span class="ico"><svg class="dente"><use href="#dente"/></svg></span><span><b>ODONTO</b>memory</span></a>
+    <nav>
+      <a href="#recursos">Recursos</a>
+      <a href="#cuspide">Cúspide IA</a>
+      <a href="#criadores">Creadores</a>
+      <div class="langs">
+        <a href="index.html" hreflang="pt-BR" ><svg role="img" aria-label="Português"><use href="#flag-br"/></svg></a>
+        <a href="en.html" hreflang="en"><svg role="img" aria-label="English"><use href="#flag-us"/></svg></a>
+        <a href="es.html" hreflang="es" aria-current="page"><svg role="img" aria-label="Español"><use href="#flag-es"/></svg></a>
+      </div>
+      <a class="btn" href="https://app.odontomemory.com.br">Entrar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="tag">Estudios de odontología</span>
+        <h1>Aprende de verdad.<br><span>Recuerda en el examen.</span></h1>
+        <p>Preguntas comentadas, flashcards con repetición espaciada, simulacros, resúmenes y Cúspide, tutora con IA. Todo en un solo lugar, del primer semestre a la residencia.</p>
+        <div class="acoes">
+          <a class="btn pri" href="https://app.odontomemory.com.br">Empezar ahora</a>
+          <a class="btn sec" href="#recursos">Conoce los recursos</a>
+        </div>
+      </div>
+      <div class="mock" aria-label="Ejemplo de pregunta en la app">
+        <div class="abas"><span class="on">Preguntas</span><span>Flashcards</span><span>Simulacros</span><span>Resúmenes</span><span>Cúspide IA</span></div>
+        <div class="q-topo"><span>Pregunta 03/20</span><span>ENADE</span></div>
+        <div class="q-tags"><span>Endodoncia</span><span>Diagnóstico pulpar</span></div>
+        <p class="enun">El paciente relata dolor espontáneo, intenso y prolongado en el diente 36, que empeora al acostarse y persiste tras el estímulo térmico. El diagnóstico más probable es:</p>
+        <div class="alt"><i>A</i>Pulpitis reversible<em>14%</em></div>
+        <div class="alt certa"><i>B</i>Pulpitis irreversible sintomática<em>71%</em></div>
+        <div class="alt"><i>C</i>Necrosis pulpar<em>9%</em></div>
+        <div class="alt"><i>D</i>Periodontitis apical crónica<em>6%</em></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="recursos">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Recursos</span>
+        <h2>Todo lo que necesitas para estudiar odontología</h2>
+        <p>Practica, repasa en el momento justo y sigue tu evolución.</p>
+      </div>
+      <div class="grade">
+        <div class="rec"><div class="ic">📝</div><h3>Preguntas comentadas</h3><p>Exámenes nacionales, residencia, oposiciones y exámenes de ingreso, con comentario en cada alternativa.</p></div>
+        <div class="rec"><div class="ic">🧠</div><h3>Flashcards</h3><p>Repetición espaciada (SM-2): cada tarjeta vuelve justo cuando estás a punto de olvidarla.</p></div>
+        <div class="rec"><div class="ic">⏱️</div><h3>Simulacros</h3><p>Arma exámenes por área y tiempo y entrena como el día de la prueba.</p></div>
+        <div class="rec"><div class="ic">📚</div><h3>Resúmenes</h3><p>Contenido directo al grano para repasar antes del examen.</p></div>
+        <div class="rec"><div class="ic">💊</div><h3>Píldoras</h3><p>Conceptos cortos para estudiar en pocos minutos, en cualquier lugar.</p></div>
+        <div class="rec"><div class="ic">📈</div><h3>Desempeño</h3><p>Aciertos por área y tema para saber exactamente dónde enfocarte.</p></div>
+        <div class="rec"><div class="ic">🗓️</div><h3>Cronograma</h3><p>Plan de estudios organizado hasta la fecha de tu examen.</p></div>
+        <div class="rec"><div class="ic">✨</div><h3>Cúspide IA</h3><p>Tutora con inteligencia artificial que resuelve dudas a cualquier hora.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ia" id="cuspide">
+    <div class="wrap">
+      <div>
+        <span class="tag">Cúspide IA</span>
+        <h2>Una tutora de odontología siempre disponible</h2>
+        <p>Pregunta sobre cualquier tema, pide la explicación de una pregunta o un resumen rápido. Cúspide responde al instante, a tu ritmo.</p>
+      </div>
+      <div class="chat" aria-label="Ejemplo de conversación con Cúspide">
+        <div class="msg eu">¿Cuál es la diferencia entre pulpitis reversible e irreversible?</div>
+        <div class="msg ela">En la reversible el dolor es provocado y desaparece poco después del estímulo. En la irreversible es espontáneo, intenso y persiste tras el estímulo, a menudo empeorando de noche.</div>
+        <div class="msg eu">¿Y la conducta en cada caso?</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Cómo funciona</span>
+        <h2>Estudia con método</h2>
+      </div>
+      <div class="passos">
+        <div class="passo"><h3>Practica</h3><p>Resuelve preguntas y simulacros y lee los comentarios de cada alternativa.</p></div>
+        <div class="passo"><h3>Repasa</h3><p>Los flashcards traen de vuelta lo que estás a punto de olvidar.</p></div>
+        <div class="passo"><h3>Sigue</h3><p>Mira tu desempeño por área y ajusta el cronograma.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="criadores" id="criadores">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Creadores</span>
+        <h2>Quién creó ODONTOmemory</h2>
+      </div>
+      <div class="pessoas">
+        <article class="pessoa">
+          <img class="foto" src="luis-carlos.jpg" alt="Foto de Luis Carlos de Azevedo">
+          <div>
+            <h3>Luis Carlos de Azevedo</h3>
+            <span class="papel">CEO de BMsoft Sistemas</span>
+            <p class="cv">Emprendedor en tecnología de la información desde hace 30 años. Graduado en Sistemas de Información por la FURB y en Administración de Empresas por la UNIDAVI, donde también hizo un posgrado en Desarrollo Web.</p>
+          </div>
+        </article>
+        <article class="pessoa">
+          <img class="foto" src="maria-cecilia.jpg" alt="Foto de Maria Cecília de Azevedo">
+          <div>
+            <h3>Maria Cecília de Azevedo</h3>
+            <span class="papel">Cirujana dentista y profesora universitaria</span>
+            <p class="cv">Máster y especialista por la USP, con más de 10 años de experiencia. Especialista en Odontología Estética y Rehabilitación, fundó la clínica Casa do Sorriso, en Lontras (Santa Catarina, Brasil). Produce contenido educativo de odontología para más de 130 mil seguidores en Instagram (<a href="https://www.instagram.com/dentista.mariacecilia/">@dentista.mariacecilia</a>) y participa en acciones sociales por todo Brasil.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>Empieza a estudiar hoy</h2>
+      <p>Crea tu cuenta y ten preguntas, flashcards y Cúspide en la palma de tu mano.</p>
+      <a class="btn pri" href="https://app.odontomemory.com.br">Crear mi cuenta</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="https://app.odontomemory.com.br"><span class="ico"><svg class="dente"><use href="#dente"/></svg></span><span><b>ODONTO</b>memory</span></a>
+    <span>© 2026 BMsoft. Todos los derechos reservados.</span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 0.1.2 — 05/12/2026
+- Homepage também em inglês (`en.html`) e espanhol (`es.html`), com bandeirinhas no topo para escolher o idioma (a do idioma atual fica destacada).
+- Visual movido para `style.css`, comum às três páginas; `traduzir.py` gera as versões em inglês e espanhol a partir do `index.html`.
+- Topo compactado no celular para caber logo, bandeiras e Entrar.
+
 ## 0.1.1 — 04/12/2026
 - Entrar, Começar agora, Criar minha conta e a logo levam para o app no novo endereço https://app.odontomemory.com.br (antes odonto-memory.bmsoft.com.br).
 
