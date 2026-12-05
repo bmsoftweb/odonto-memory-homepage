@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.1.3 — 05/12/2026
+- Links para o app abrem no idioma da página: `?lang=pt`, `?lang=en` e `?lang=es` (o app guarda a escolha); `traduzir.py` já gera os links certos nas versões em inglês e espanhol.
+
 ## 0.1.2 — 05/12/2026
 - Homepage também em inglês (`en.html`) e espanhol (`es.html`), com bandeirinhas no topo para escolher o idioma (a do idioma atual fica destacada).
 - Visual movido para `style.css`, comum às três páginas; `traduzir.py` gera as versões em inglês e espanhol a partir do `index.html`.

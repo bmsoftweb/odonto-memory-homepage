@@ -109,5 +109,7 @@ for i, nome in enumerate(('en.html', 'es.html')):
     for k, v in T.items():
         assert html.count(k) == 1, f'texto não encontrado (ou repetido) no index.html: {k[:60]}'
         html = html.replace(k, v[i])
+    # Os links para o app (vários) abrem o app no idioma da página
+    html = html.replace('app.odontomemory.com.br/?lang=pt', 'app.odontomemory.com.br/?lang=' + nome[:2])
     (pasta / nome).write_text(html, encoding='utf-8')
     print('gerado', nome)
