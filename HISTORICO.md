@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 0.1.5 — 06/12/2026
+- Número de questões atualizado para 30.072, com as 13 áreas da odontologia embaixo; novo script `numeros.cjs` atualiza os números direto do banco do app.
+- Nova seção "Desafio rápido": três perguntas para responder na própria página, sem cadastro, com a explicação na hora.
+- Novas seções "Para quem é" (vestibular, graduação, residência e concurso) e "Perguntas frequentes".
+- Destaque para os 14 dias grátis com acesso completo, sem cartão, no topo e na chamada final.
+- Texto corrigido: "gabarito na hora e mais de 10 mil explicações" no lugar de "comentário em cada alternativa".
+
 ## 0.1.4 — 05/12/2026
 - Nova seção "Banco de questões" com o total de questões publicadas (5.724) e a divisão por origem: vestibular, residência, concursos, Teste de Progresso, ENADE e autorais, também em inglês e espanhol.
 - Link do `style.css` com a versão (`?v=0.1.4`), para o navegador não usar o visual antigo guardado ao trocar de idioma.

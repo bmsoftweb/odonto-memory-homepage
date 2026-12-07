@@ -9,7 +9,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=0.1.4">
+<link rel="stylesheet" href="style.css?v=0.1.5">
 <link rel="alternate" hreflang="pt-BR" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
 <link rel="alternate" hreflang="es" href="es.html">
@@ -49,6 +49,7 @@
           <a class="btn pri" href="https://app.odontomemory.com.br/?lang=es">Empezar ahora</a>
           <a class="btn sec" href="#recursos">Conoce los recursos</a>
         </div>
+        <p class="nota">14 días gratis con acceso completo. Sin tarjeta.</p>
       </div>
       <div class="mock" aria-label="Ejemplo de pregunta en la app">
         <div class="abas"><span class="on">Preguntas</span><span>Flashcards</span><span>Simulacros</span><span>Resúmenes</span><span>Cúspide IA</span></div>
@@ -71,7 +72,7 @@
         <p>Practica, repasa en el momento justo y sigue tu evolución.</p>
       </div>
       <div class="grade">
-        <div class="rec"><div class="ic">📝</div><h3>Preguntas comentadas</h3><p>Exámenes nacionales, residencia, oposiciones y exámenes de ingreso, con comentario en cada alternativa.</p></div>
+        <div class="rec"><div class="ic">📝</div><h3>Preguntas comentadas</h3><p>Exámenes nacionales, residencia, oposiciones y exámenes de ingreso, con respuesta al instante y más de 10 mil explicaciones.</p></div>
         <div class="rec"><div class="ic">🧠</div><h3>Flashcards</h3><p>Repetición espaciada (SM-2): cada tarjeta vuelve justo cuando estás a punto de olvidarla.</p></div>
         <div class="rec"><div class="ic">⏱️</div><h3>Simulacros</h3><p>Arma exámenes por área y tiempo y entrena como el día de la prueba.</p></div>
         <div class="rec"><div class="ic">📚</div><h3>Resúmenes</h3><p>Contenido directo al grano para repasar antes del examen.</p></div>
@@ -83,22 +84,59 @@
     </div>
   </section>
 
-  <!-- números do banco do app (questoes ativas e publicadas, por origem) em 05/12/2026 -->
+  <!-- números: node numeros.cjs (questões ativas e publicadas no banco do app) -->
   <section class="banco" id="questoes">
     <div class="wrap">
       <div class="cab">
         <span class="tag">Banco de preguntas</span>
-        <h2><b>5.724</b> preguntas para practicar</h2>
-        <p>Preguntas de residencia, exámenes de ingreso, oposiciones, Test de Progreso y ENADE (examen nacional de Brasil), además de preguntas propias.</p>
+        <h2><b data-n="total">30.072</b> preguntas para practicar</h2>
+        <p>Preguntas de residencia, oposiciones, exámenes de ingreso, Test de Progreso y ENADE (examen nacional de Brasil), además de preguntas propias.</p>
       </div>
       <div class="numeros">
-        <div><b>2.502</b><span>Exámenes de ingreso</span></div>
-        <div><b>2.444</b><span>Residencia</span></div>
-        <div><b>221</b><span>Oposiciones</span></div>
-        <div><b>203</b><span>Test de Progreso</span></div>
-        <div><b>133</b><span>ENADE</span></div>
-        <div><b>221</b><span>Propias</span></div>
+        <div><b data-n="residencia">13.883</b><span>Residencia</span></div>
+        <div><b data-n="concurso">13.130</b><span>Oposiciones</span></div>
+        <div><b data-n="vestibular">2.502</b><span>Exámenes de ingreso</span></div>
+        <div><b data-n="autoral">221</b><span>Propias</span></div>
+        <div><b data-n="teste_progresso">203</b><span>Test de Progreso</span></div>
+        <div><b data-n="enade">133</b><span>ENADE</span></div>
       </div>
+      <ul class="areas" aria-label="Áreas de la odontología">
+        <li>Salud Colectiva</li><li>Estomatología y Patología Oral</li><li>Odontología Restauradora</li><li>Anatomía y Tallado Dental</li><li>Cirugía y Traumatología</li><li>Endodoncia</li><li>Farmacología y Anestesiología</li><li>Periodoncia</li><li>Prótesis</li><li>Odontopediatría</li><li>Ortodoncia</li><li>Radiología e Imagenología</li><li>Oclusión y TTM</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="desafio">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Desafío rápido</span>
+        <h2>¿Lo recuerdas?</h2>
+        <p>Tres preguntas, sin registro. Elige una alternativa y mira la explicación al instante.</p>
+      </div>
+      <div class="desafio">
+        <fieldset class="quiz">
+          <legend><span>Anatomía dental</span>¿Cuántas raíces tiene normalmente el primer molar superior permanente?</legend>
+          <label class="alt"><input type="radio" name="q1"><i>A</i>Una</label>
+          <label class="alt"><input type="radio" name="q1"><i>B</i>Dos</label>
+          <label class="alt ok"><input type="radio" name="q1"><i>C</i>Tres</label>
+          <p class="exp" role="status"><span><b>Respuesta: C.</b> Son tres: dos vestibulares (mesial y distal) y una palatina.</span></p>
+        </fieldset>
+        <fieldset class="quiz">
+          <legend><span>Anestesiología</span>¿Qué nervio da sensibilidad a la pulpa de los molares inferiores?</legend>
+          <label class="alt"><input type="radio" name="q2"><i>A</i>Lingual</label>
+          <label class="alt ok"><input type="radio" name="q2"><i>B</i>Alveolar inferior</label>
+          <label class="alt"><input type="radio" name="q2"><i>C</i>Infraorbitario</label>
+          <p class="exp" role="status"><span><b>Respuesta: B.</b> El alveolar inferior recorre el conducto mandibular e inerva la pulpa de los dientes inferiores.</span></p>
+        </fieldset>
+        <fieldset class="quiz">
+          <legend><span>Cariología</span>¿Por debajo de qué pH, aproximadamente, empieza a desmineralizarse el esmalte?</legend>
+          <label class="alt ok"><input type="radio" name="q3"><i>A</i>5,5</label>
+          <label class="alt"><input type="radio" name="q3"><i>B</i>7,0</label>
+          <label class="alt"><input type="radio" name="q3"><i>C</i>8,5</label>
+          <p class="exp" role="status"><span><b>Respuesta: A.</b> El pH crítico del esmalte es de alrededor de 5,5. El de la dentina es más alto, cerca de 6,5.</span></p>
+        </fieldset>
+      </div>
+      <p class="chamada"><a class="btn pri" href="https://app.odontomemory.com.br/?lang=es">Quiero más preguntas</a></p>
     </div>
   </section>
 
@@ -117,6 +155,22 @@
     </div>
   </section>
 
+  <section class="publico" id="para-quem">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Para quién es</span>
+        <h2>¿En qué etapa estás?</h2>
+        <p>La misma app te acompaña desde el examen de ingreso hasta la carrera profesional.</p>
+      </div>
+      <div class="grade">
+        <div class="rec"><div class="ic">🎯</div><h3>Quiero entrar en la universidad</h3><p>Preguntas del ENEM y de otros exámenes de ingreso de Brasil, como la FUVEST, para entrenar antes de la prueba.</p></div>
+        <div class="rec"><div class="ic">🎓</div><h3>Estoy en la carrera</h3><p>Repasa cada asignatura para los exámenes del semestre, el Test de Progreso y el ENADE.</p></div>
+        <div class="rec"><div class="ic">🦷</div><h3>Voy a presentarme a la residencia</h3><p>Filtra por área, entidad examinadora y año y descubre dónde aún pierdes puntos.</p></div>
+        <div class="rec"><div class="ic">🏛️</div><h3>Quiero aprobar una oposición</h3><p>Entrena con preguntas de entidades examinadoras de Brasil como FCC, FGV e Instituto AOCP.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
       <div class="cab">
@@ -124,7 +178,7 @@
         <h2>Estudia con método</h2>
       </div>
       <div class="passos">
-        <div class="passo"><h3>Practica</h3><p>Resuelve preguntas y simulacros y lee los comentarios de cada alternativa.</p></div>
+        <div class="passo"><h3>Practica</h3><p>Resuelve preguntas y simulacros y comprueba en qué acertaste y en qué fallaste.</p></div>
         <div class="passo"><h3>Repasa</h3><p>Los flashcards traen de vuelta lo que estás a punto de olvidar.</p></div>
         <div class="passo"><h3>Sigue</h3><p>Mira tu desempeño por área y ajusta el cronograma.</p></div>
       </div>
@@ -158,10 +212,24 @@
     </div>
   </section>
 
+  <section class="duvidas" id="duvidas">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Dudas</span>
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <details><summary>¿Es gratis para empezar?</summary><p>Sí. Son 14 días de acceso completo, sin tarjeta. Después puedes suscribirte o seguir en la versión gratuita, con parte del contenido y 10 preguntas al día, sin Cúspide IA. Por ahora la suscripción solo está disponible en Brasil, en reales y con CPF (documento fiscal brasileño).</p></details>
+      <details><summary>¿Funciona en el móvil?</summary><p>Sí. La app se abre en el navegador del móvil, la tableta o el ordenador, y tu progreso acompaña a tu cuenta.</p></details>
+      <details><summary>¿De dónde vienen las preguntas?</summary><p>De exámenes de residencia, oposiciones, exámenes de ingreso, ENADE y Test de Progreso, además de preguntas propias. Las de examen muestran la fuente, como la entidad examinadora y el año.</p></details>
+      <details><summary>¿Todas las preguntas tienen explicación?</summary><p>Todas tienen la respuesta correcta, y más de 10 mil ya tienen explicación. Si te queda alguna duda, pregúntale a Cúspide.</p></details>
+      <details><summary>¿Puedo estudiar en otro idioma?</summary><p>Sí. La app está en portugués, inglés y español. El contenido que aún no se ha traducido aparece en portugués.</p></details>
+    </div>
+  </section>
+
   <section class="final">
     <div class="wrap">
       <h2>Empieza a estudiar hoy</h2>
-      <p>Crea tu cuenta y ten preguntas, flashcards y Cúspide en la palma de tu mano.</p>
+      <p>Tienes 14 días de acceso completo, sin tarjeta.</p>
       <a class="btn pri" href="https://app.odontomemory.com.br/?lang=es">Crear mi cuenta</a>
     </div>
   </section>

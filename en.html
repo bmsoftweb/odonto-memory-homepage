@@ -9,7 +9,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=0.1.4">
+<link rel="stylesheet" href="style.css?v=0.1.5">
 <link rel="alternate" hreflang="pt-BR" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
 <link rel="alternate" hreflang="es" href="es.html">
@@ -49,6 +49,7 @@
           <a class="btn pri" href="https://app.odontomemory.com.br/?lang=en">Get started</a>
           <a class="btn sec" href="#recursos">See the features</a>
         </div>
+        <p class="nota">14 days free with full access. No card required.</p>
       </div>
       <div class="mock" aria-label="Sample question in the app">
         <div class="abas"><span class="on">Questions</span><span>Flashcards</span><span>Mock exams</span><span>Summaries</span><span>Cúspide IA</span></div>
@@ -71,7 +72,7 @@
         <p>Practice, review at the right time and track your progress.</p>
       </div>
       <div class="grade">
-        <div class="rec"><div class="ic">📝</div><h3>Questions with explanations</h3><p>National exams, residency, civil service and entrance exams, with an explanation for every option.</p></div>
+        <div class="rec"><div class="ic">📝</div><h3>Questions with explanations</h3><p>National exams, residency, civil service and entrance exams, with instant answers and more than 10,000 explanations.</p></div>
         <div class="rec"><div class="ic">🧠</div><h3>Flashcards</h3><p>Spaced repetition (SM-2): each card comes back right when you are about to forget it.</p></div>
         <div class="rec"><div class="ic">⏱️</div><h3>Mock exams</h3><p>Build exams by subject and time limit and practice as if it were exam day.</p></div>
         <div class="rec"><div class="ic">📚</div><h3>Summaries</h3><p>Straight-to-the-point content to review before the exam.</p></div>
@@ -83,22 +84,59 @@
     </div>
   </section>
 
-  <!-- números do banco do app (questoes ativas e publicadas, por origem) em 05/12/2026 -->
+  <!-- números: node numeros.cjs (questões ativas e publicadas no banco do app) -->
   <section class="banco" id="questoes">
     <div class="wrap">
       <div class="cab">
         <span class="tag">Question bank</span>
-        <h2><b>5,724</b> questions to practice</h2>
-        <p>Questions from residency, university entrance and civil service exams, Progress Tests and ENADE (the Brazilian national exam), plus original questions.</p>
+        <h2><b data-n="total">30,072</b> questions to practice</h2>
+        <p>Questions from residency, civil service and university entrance exams, Progress Tests and ENADE (the Brazilian national exam), plus original questions.</p>
       </div>
       <div class="numeros">
-        <div><b>2,502</b><span>Entrance exams</span></div>
-        <div><b>2,444</b><span>Residency</span></div>
-        <div><b>221</b><span>Civil service</span></div>
-        <div><b>203</b><span>Progress Test</span></div>
-        <div><b>133</b><span>ENADE</span></div>
-        <div><b>221</b><span>Original</span></div>
+        <div><b data-n="residencia">13,883</b><span>Residency</span></div>
+        <div><b data-n="concurso">13,130</b><span>Civil service</span></div>
+        <div><b data-n="vestibular">2,502</b><span>Entrance exams</span></div>
+        <div><b data-n="autoral">221</b><span>Original</span></div>
+        <div><b data-n="teste_progresso">203</b><span>Progress Test</span></div>
+        <div><b data-n="enade">133</b><span>ENADE</span></div>
       </div>
+      <ul class="areas" aria-label="Areas of dentistry">
+        <li>Public Health</li><li>Oral Medicine and Pathology</li><li>Restorative Dentistry</li><li>Dental Anatomy and Carving</li><li>Oral and Maxillofacial Surgery</li><li>Endodontics</li><li>Pharmacology and Anesthesiology</li><li>Periodontics</li><li>Prosthodontics</li><li>Pediatric Dentistry</li><li>Orthodontics</li><li>Radiology and Imaging</li><li>Occlusion and TMD</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="desafio">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Quick challenge</span>
+        <h2>Do you remember?</h2>
+        <p>Three questions, no sign-up. Pick an option and see the explanation right away.</p>
+      </div>
+      <div class="desafio">
+        <fieldset class="quiz">
+          <legend><span>Dental anatomy</span>How many roots does a permanent maxillary first molar normally have?</legend>
+          <label class="alt"><input type="radio" name="q1"><i>A</i>One</label>
+          <label class="alt"><input type="radio" name="q1"><i>B</i>Two</label>
+          <label class="alt ok"><input type="radio" name="q1"><i>C</i>Three</label>
+          <p class="exp" role="status"><span><b>Answer: C.</b> There are three: two buccal (mesial and distal) and one palatal.</span></p>
+        </fieldset>
+        <fieldset class="quiz">
+          <legend><span>Anesthesiology</span>Which nerve supplies sensation to the pulp of the mandibular molars?</legend>
+          <label class="alt"><input type="radio" name="q2"><i>A</i>Lingual</label>
+          <label class="alt ok"><input type="radio" name="q2"><i>B</i>Inferior alveolar</label>
+          <label class="alt"><input type="radio" name="q2"><i>C</i>Infraorbital</label>
+          <p class="exp" role="status"><span><b>Answer: B.</b> The inferior alveolar nerve runs through the mandibular canal and supplies the pulp of the lower teeth.</span></p>
+        </fieldset>
+        <fieldset class="quiz">
+          <legend><span>Cariology</span>Below approximately which pH does enamel start to demineralize?</legend>
+          <label class="alt ok"><input type="radio" name="q3"><i>A</i>5.5</label>
+          <label class="alt"><input type="radio" name="q3"><i>B</i>7.0</label>
+          <label class="alt"><input type="radio" name="q3"><i>C</i>8.5</label>
+          <p class="exp" role="status"><span><b>Answer: A.</b> The critical pH of enamel is about 5.5. For dentin it is higher, close to 6.5.</span></p>
+        </fieldset>
+      </div>
+      <p class="chamada"><a class="btn pri" href="https://app.odontomemory.com.br/?lang=en">I want more questions</a></p>
     </div>
   </section>
 
@@ -117,6 +155,22 @@
     </div>
   </section>
 
+  <section class="publico" id="para-quem">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Who it is for</span>
+        <h2>Where are you in your journey?</h2>
+        <p>The same app goes with you from entrance exams to your career.</p>
+      </div>
+      <div class="grade">
+        <div class="rec"><div class="ic">🎯</div><h3>I want to get into university</h3><p>Questions from ENEM and other Brazilian entrance exams, such as FUVEST, to practice before the test.</p></div>
+        <div class="rec"><div class="ic">🎓</div><h3>I am in dental school</h3><p>Review each subject for your semester exams, the Progress Test and ENADE.</p></div>
+        <div class="rec"><div class="ic">🦷</div><h3>I am applying for residency</h3><p>Filter by subject, exam board and year and find out where you still lose points.</p></div>
+        <div class="rec"><div class="ic">🏛️</div><h3>I want a public service job</h3><p>Practice with questions from Brazilian exam boards such as FCC, FGV and Instituto AOCP.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
       <div class="cab">
@@ -124,7 +178,7 @@
         <h2>Study with a method</h2>
       </div>
       <div class="passos">
-        <div class="passo"><h3>Practice</h3><p>Solve questions and mock exams and read the explanation for each option.</p></div>
+        <div class="passo"><h3>Practice</h3><p>Solve questions and mock exams and see what you got right and wrong.</p></div>
         <div class="passo"><h3>Review</h3><p>Flashcards bring back what you are about to forget.</p></div>
         <div class="passo"><h3>Track</h3><p>See your performance by subject and adjust your study plan.</p></div>
       </div>
@@ -158,10 +212,24 @@
     </div>
   </section>
 
+  <section class="duvidas" id="duvidas">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Questions</span>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <details><summary>Is it free to start?</summary><p>Yes. You get 14 days of full access, no card required. After that you can subscribe or stay on the free version, with part of the content and 10 questions a day, without Cúspide AI. Subscriptions are currently available only in Brazil, in reais and with a CPF (Brazilian tax ID).</p></details>
+      <details><summary>Does it work on my phone?</summary><p>Yes. The app opens in the browser on your phone, tablet or computer, and your progress follows your account.</p></details>
+      <details><summary>Where do the questions come from?</summary><p>From residency, civil service and entrance exams, ENADE and the Progress Test, plus original questions. Exam questions show their source, such as exam board and year.</p></details>
+      <details><summary>Do all questions have an explanation?</summary><p>All of them have an answer key, and more than 10,000 already have an explanation. If you still have doubts, ask Cúspide.</p></details>
+      <details><summary>Can I study in another language?</summary><p>Yes. The app is available in Portuguese, English and Spanish. Content that has not been translated yet appears in Portuguese.</p></details>
+    </div>
+  </section>
+
   <section class="final">
     <div class="wrap">
       <h2>Start studying today</h2>
-      <p>Create your account and have questions, flashcards and Cúspide in the palm of your hand.</p>
+      <p>Get 14 days of full access, no card required.</p>
       <a class="btn pri" href="https://app.odontomemory.com.br/?lang=en">Create my account</a>
     </div>
   </section>
