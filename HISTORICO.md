@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.1.6 — 06/12/2026
+- "Começar agora", "Quero mais questões" e "Criar minha conta" abrem direto a janela de cadastro do app.
+- Os `utm_*` do anúncio passam da homepage para o app, para saber de qual anúncio veio cada cadastro (`medicao.js`).
+- Pixel da Meta preparado, só com o aceite do visitante; fica desligado, sem aviso de cookies, até o número do Pixel ser preenchido em `medicao.js`.
+- Nova página "Política de privacidade" (`privacidade.html`), com link no rodapé.
+
 ## 0.1.5 — 06/12/2026
 - Número de questões atualizado para 30.072, com as 13 áreas da odontologia embaixo; novo script `numeros.cjs` atualiza os números direto do banco do app.
 - Nova seção "Desafio rápido": três perguntas para responder na própria página, sem cadastro, com a explicação na hora.

@@ -222,6 +222,7 @@ T = {  # texto em português: (inglês, espanhol)
   'São 14 dias de acesso completo, sem informar cartão.':
     ('Get 14 days of full access, no card required.', 'Tienes 14 días de acceso completo, sin tarjeta.'),
   '>Criar minha conta</a>': ('>Create my account</a>', '>Crear mi cuenta</a>'),
+  '>Privacidade</a>': ('>Privacy</a>', '>Privacidad</a>'),
   'Todos os direitos reservados.': ('All rights reserved.', 'Todos los derechos reservados.'),
 }
 
