@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.1.7 — 08/12/2026
+- Política de privacidade atualizada: a cobrança passou do Asaas para o Stripe, e o CPF não é mais guardado pelo ODONTOmemory em novas compras.
+
 ## 0.1.6 — 06/12/2026
 - "Começar agora", "Quero mais questões" e "Criar minha conta" abrem direto a janela de cadastro do app.
 - Os `utm_*` do anúncio passam da homepage para o app, para saber de qual anúncio veio cada cadastro (`medicao.js`).
