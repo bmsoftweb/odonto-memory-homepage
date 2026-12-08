@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 0.1.9 — 08/12/2026
+- A questão do topo, a mesma do anúncio, agora pode ser respondida na própria página, com a explicação na hora.
+- O "Desafio rápido" subiu para logo depois do topo.
+- O botão "Começar agora" virou "Testar 14 dias grátis"; no celular, ele também acompanha a rolagem no rodapé da tela.
+
 ## 0.1.8 — 08/12/2026
 - Páginas em inglês e espanhol: o aviso de que a assinatura só estava disponível no Brasil e com CPF deu lugar à forma de pagamento atual (cartão de crédito na página do Stripe, em reais).
 

@@ -22,14 +22,10 @@ T = {  # texto em português: (inglês, espanhol)
   'Questões comentadas, flashcards com repetição espaçada, simulados, resumos e a Cúspide, tutora com IA. Tudo num lugar só, do primeiro período à residência.':
     ('Questions with explanations, spaced-repetition flashcards, mock exams, summaries and Cúspide, an AI tutor. All in one place, from your first semester to residency.',
      'Preguntas comentadas, flashcards con repetición espaciada, simulacros, resúmenes y Cúspide, tutora con IA. Todo en un solo lugar, del primer semestre a la residencia.'),
-  '>Começar agora</a>': ('>Get started</a>', '>Empezar ahora</a>'),
+  '>Testar 14 dias grátis</a>': ('>Try it free for 14 days</a>', '>Probar 14 días gratis</a>'),
+  '<span>Testar 14 dias grátis</span>': ('<span>Try it free for 14 days</span>', '<span>Probar 14 días gratis</span>'),
   '>Conheça os recursos</a>': ('>See the features</a>', '>Conoce los recursos</a>'),
-  'aria-label="Exemplo de questão no app"': ('aria-label="Sample question in the app"', 'aria-label="Ejemplo de pregunta en la app"'),
-  '<span class="on">Questões</span><span>Flashcards</span><span>Simulados</span><span>Resumos</span>':
-    ('<span class="on">Questions</span><span>Flashcards</span><span>Mock exams</span><span>Summaries</span>',
-     '<span class="on">Preguntas</span><span>Flashcards</span><span>Simulacros</span><span>Resúmenes</span>'),
-  'Questão 03/20': ('Question 03/20', 'Pregunta 03/20'),
-  '<span>Endodontia</span><span>Diagnóstico pulpar</span>': ('<span>Endodontics</span><span>Pulp diagnosis</span>', '<span>Endodoncia</span><span>Diagnóstico pulpar</span>'),
+  'Responda agora: Endodontia': ('Answer now: Endodontics', 'Responde ahora: Endodoncia'),
   'Paciente relata dor espontânea, intensa e prolongada no dente 36, que piora ao deitar e persiste após o estímulo térmico. O diagnóstico mais provável é:':
     ('A patient reports spontaneous, intense and lingering pain in tooth 36 that gets worse when lying down and persists after thermal stimulus. The most likely diagnosis is:',
      'El paciente relata dolor espontáneo, intenso y prolongado en el diente 36, que empeora al acostarse y persiste tras el estímulo térmico. El diagnóstico más probable es:'),
@@ -37,6 +33,9 @@ T = {  # texto em português: (inglês, espanhol)
   '</i>Pulpite irreversível sintomática<': ('</i>Symptomatic irreversible pulpitis<', '</i>Pulpitis irreversible sintomática<'),
   '</i>Necrose pulpar<': ('</i>Pulp necrosis<', '</i>Necrosis pulpar<'),
   '</i>Periodontite apical crônica<': ('</i>Chronic apical periodontitis<', '</i>Periodontitis apical crónica<'),
+  '<b>Resposta: B.</b> A dor é espontânea e continua depois do estímulo. Na pulpite reversível, ela é provocada e passa logo.':
+    ('<b>Answer: B.</b> The pain is spontaneous and lingers after the stimulus. In reversible pulpitis it is provoked and fades quickly.',
+     '<b>Respuesta: B.</b> El dolor es espontáneo y continúa después del estímulo. En la pulpitis reversible es provocado y pasa enseguida.'),
   '<span class="tag">Recursos</span>': ('<span class="tag">Features</span>', '<span class="tag">Recursos</span>'),
   'Tudo o que você precisa para estudar odontologia': ('Everything you need to study dentistry', 'Todo lo que necesitas para estudiar odontología'),
   'Pratique, revise no momento certo e acompanhe a sua evolução.': ('Practice, review at the right time and track your progress.', 'Practica, repasa en el momento justo y sigue tu evolución.'),
@@ -94,9 +93,9 @@ T = {  # texto em português: (inglês, espanhol)
   'Será que você lembra?':
     ('Do you remember?',
      '¿Lo recuerdas?'),
-  'Três perguntas, sem cadastro. Escolha uma alternativa e veja a explicação na hora.':
-    ('Three questions, no sign-up. Pick an option and see the explanation right away.',
-     'Tres preguntas, sin registro. Elige una alternativa y mira la explicación al instante.'),
+  'Mais três perguntas, sem cadastro. Escolha uma alternativa e veja a explicação na hora.':
+    ('Three more questions, no sign-up. Pick an option and see the explanation right away.',
+     'Tres preguntas más, sin registro. Elige una alternativa y mira la explicación al instante.'),
   '<span>Anatomia dental</span>Quantas raízes tem, normalmente, o primeiro molar superior permanente?':
     ('<span>Dental anatomy</span>How many roots does a permanent maxillary first molar normally have?',
      '<span>Anatomía dental</span>¿Cuántas raíces tiene normalmente el primer molar superior permanente?'),

@@ -9,7 +9,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=0.1.5">
+<link rel="stylesheet" href="style.css?v=0.1.9">
 <script src="medicao.js" defer></script>
 <link rel="alternate" hreflang="pt-BR" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
@@ -47,23 +47,55 @@
         <h1>Really learn it.<br><span>Remember it on exam day.</span></h1>
         <p>Questions with explanations, spaced-repetition flashcards, mock exams, summaries and Cúspide, an AI tutor. All in one place, from your first semester to residency.</p>
         <div class="acoes">
-          <a class="btn pri" href="https://app.odontomemory.com.br/?lang=en#cadastro">Get started</a>
+          <a class="btn pri" href="https://app.odontomemory.com.br/?lang=en#cadastro">Try it free for 14 days</a>
           <a class="btn sec" href="#recursos">See the features</a>
         </div>
         <p class="nota">14 days free with full access. No card required.</p>
       </div>
-      <div class="mock" aria-label="Sample question in the app">
-        <div class="abas"><span class="on">Questions</span><span>Flashcards</span><span>Mock exams</span><span>Summaries</span><span>Cúspide IA</span></div>
-        <div class="q-topo"><span>Question 03/20</span><span>ENADE</span></div>
-        <div class="q-tags"><span>Endodontics</span><span>Pulp diagnosis</span></div>
-        <p class="enun">A patient reports spontaneous, intense and lingering pain in tooth 36 that gets worse when lying down and persists after thermal stimulus. The most likely diagnosis is:</p>
-        <div class="alt"><i>A</i>Reversible pulpitis<em>14%</em></div>
-        <div class="alt certa"><i>B</i>Symptomatic irreversible pulpitis<em>71%</em></div>
-        <div class="alt"><i>C</i>Pulp necrosis<em>9%</em></div>
-        <div class="alt"><i>D</i>Chronic apical periodontitis<em>6%</em></div>
-      </div>
+      <fieldset class="mock quiz">
+        <legend><span>Answer now: Endodontics</span>A patient reports spontaneous, intense and lingering pain in tooth 36 that gets worse when lying down and persists after thermal stimulus. The most likely diagnosis is:</legend>
+        <label class="alt"><input type="radio" name="q0"><i>A</i>Reversible pulpitis</label>
+        <label class="alt ok"><input type="radio" name="q0"><i>B</i>Symptomatic irreversible pulpitis</label>
+        <label class="alt"><input type="radio" name="q0"><i>C</i>Pulp necrosis</label>
+        <label class="alt"><input type="radio" name="q0"><i>D</i>Chronic apical periodontitis</label>
+        <p class="exp" role="status"><span><b>Answer: B.</b> The pain is spontaneous and lingers after the stimulus. In reversible pulpitis it is provoked and fades quickly.</span></p>
+      </fieldset>
     </div>
   </div>
+
+  <section id="desafio">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Quick challenge</span>
+        <h2>Do you remember?</h2>
+        <p>Three more questions, no sign-up. Pick an option and see the explanation right away.</p>
+      </div>
+      <div class="desafio">
+        <fieldset class="quiz">
+          <legend><span>Dental anatomy</span>How many roots does a permanent maxillary first molar normally have?</legend>
+          <label class="alt"><input type="radio" name="q1"><i>A</i>One</label>
+          <label class="alt"><input type="radio" name="q1"><i>B</i>Two</label>
+          <label class="alt ok"><input type="radio" name="q1"><i>C</i>Three</label>
+          <p class="exp" role="status"><span><b>Answer: C.</b> There are three: two buccal (mesial and distal) and one palatal.</span></p>
+        </fieldset>
+        <fieldset class="quiz">
+          <legend><span>Anesthesiology</span>Which nerve supplies sensation to the pulp of the mandibular molars?</legend>
+          <label class="alt"><input type="radio" name="q2"><i>A</i>Lingual</label>
+          <label class="alt ok"><input type="radio" name="q2"><i>B</i>Inferior alveolar</label>
+          <label class="alt"><input type="radio" name="q2"><i>C</i>Infraorbital</label>
+          <p class="exp" role="status"><span><b>Answer: B.</b> The inferior alveolar nerve runs through the mandibular canal and supplies the pulp of the lower teeth.</span></p>
+        </fieldset>
+        <fieldset class="quiz">
+          <legend><span>Cariology</span>Below approximately which pH does enamel start to demineralize?</legend>
+          <label class="alt ok"><input type="radio" name="q3"><i>A</i>5.5</label>
+          <label class="alt"><input type="radio" name="q3"><i>B</i>7.0</label>
+          <label class="alt"><input type="radio" name="q3"><i>C</i>8.5</label>
+          <p class="exp" role="status"><span><b>Answer: A.</b> The critical pH of enamel is about 5.5. For dentin it is higher, close to 6.5.</span></p>
+        </fieldset>
+      </div>
+      <p class="chamada"><a class="btn pri" href="https://app.odontomemory.com.br/?lang=en#cadastro">I want more questions</a></p>
+    </div>
+  </section>
 
   <section id="recursos">
     <div class="wrap">
@@ -104,40 +136,6 @@
       <ul class="areas" aria-label="Areas of dentistry">
         <li>Public Health</li><li>Oral Medicine and Pathology</li><li>Restorative Dentistry</li><li>Dental Anatomy and Carving</li><li>Oral and Maxillofacial Surgery</li><li>Endodontics</li><li>Pharmacology and Anesthesiology</li><li>Periodontics</li><li>Prosthodontics</li><li>Pediatric Dentistry</li><li>Orthodontics</li><li>Radiology and Imaging</li><li>Occlusion and TMD</li>
       </ul>
-    </div>
-  </section>
-
-  <section id="desafio">
-    <div class="wrap">
-      <div class="cab">
-        <span class="tag">Quick challenge</span>
-        <h2>Do you remember?</h2>
-        <p>Three questions, no sign-up. Pick an option and see the explanation right away.</p>
-      </div>
-      <div class="desafio">
-        <fieldset class="quiz">
-          <legend><span>Dental anatomy</span>How many roots does a permanent maxillary first molar normally have?</legend>
-          <label class="alt"><input type="radio" name="q1"><i>A</i>One</label>
-          <label class="alt"><input type="radio" name="q1"><i>B</i>Two</label>
-          <label class="alt ok"><input type="radio" name="q1"><i>C</i>Three</label>
-          <p class="exp" role="status"><span><b>Answer: C.</b> There are three: two buccal (mesial and distal) and one palatal.</span></p>
-        </fieldset>
-        <fieldset class="quiz">
-          <legend><span>Anesthesiology</span>Which nerve supplies sensation to the pulp of the mandibular molars?</legend>
-          <label class="alt"><input type="radio" name="q2"><i>A</i>Lingual</label>
-          <label class="alt ok"><input type="radio" name="q2"><i>B</i>Inferior alveolar</label>
-          <label class="alt"><input type="radio" name="q2"><i>C</i>Infraorbital</label>
-          <p class="exp" role="status"><span><b>Answer: B.</b> The inferior alveolar nerve runs through the mandibular canal and supplies the pulp of the lower teeth.</span></p>
-        </fieldset>
-        <fieldset class="quiz">
-          <legend><span>Cariology</span>Below approximately which pH does enamel start to demineralize?</legend>
-          <label class="alt ok"><input type="radio" name="q3"><i>A</i>5.5</label>
-          <label class="alt"><input type="radio" name="q3"><i>B</i>7.0</label>
-          <label class="alt"><input type="radio" name="q3"><i>C</i>8.5</label>
-          <p class="exp" role="status"><span><b>Answer: A.</b> The critical pH of enamel is about 5.5. For dentin it is higher, close to 6.5.</span></p>
-        </fieldset>
-      </div>
-      <p class="chamada"><a class="btn pri" href="https://app.odontomemory.com.br/?lang=en#cadastro">I want more questions</a></p>
     </div>
   </section>
 
@@ -234,6 +232,9 @@
       <a class="btn pri" href="https://app.odontomemory.com.br/?lang=en#cadastro">Create my account</a>
     </div>
   </section>
+
+  <!-- só no celular: acompanha a rolagem depois que o botão do topo sai da tela -->
+  <div class="fixo"><a class="btn pri" href="https://app.odontomemory.com.br/?lang=en#cadastro"><span>Try it free for 14 days</span></a></div>
 </main>
 
 <footer>

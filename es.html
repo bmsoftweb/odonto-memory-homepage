@@ -9,7 +9,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=0.1.5">
+<link rel="stylesheet" href="style.css?v=0.1.9">
 <script src="medicao.js" defer></script>
 <link rel="alternate" hreflang="pt-BR" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
@@ -47,23 +47,55 @@
         <h1>Aprende de verdad.<br><span>Recuerda en el examen.</span></h1>
         <p>Preguntas comentadas, flashcards con repetición espaciada, simulacros, resúmenes y Cúspide, tutora con IA. Todo en un solo lugar, del primer semestre a la residencia.</p>
         <div class="acoes">
-          <a class="btn pri" href="https://app.odontomemory.com.br/?lang=es#cadastro">Empezar ahora</a>
+          <a class="btn pri" href="https://app.odontomemory.com.br/?lang=es#cadastro">Probar 14 días gratis</a>
           <a class="btn sec" href="#recursos">Conoce los recursos</a>
         </div>
         <p class="nota">14 días gratis con acceso completo. Sin tarjeta.</p>
       </div>
-      <div class="mock" aria-label="Ejemplo de pregunta en la app">
-        <div class="abas"><span class="on">Preguntas</span><span>Flashcards</span><span>Simulacros</span><span>Resúmenes</span><span>Cúspide IA</span></div>
-        <div class="q-topo"><span>Pregunta 03/20</span><span>ENADE</span></div>
-        <div class="q-tags"><span>Endodoncia</span><span>Diagnóstico pulpar</span></div>
-        <p class="enun">El paciente relata dolor espontáneo, intenso y prolongado en el diente 36, que empeora al acostarse y persiste tras el estímulo térmico. El diagnóstico más probable es:</p>
-        <div class="alt"><i>A</i>Pulpitis reversible<em>14%</em></div>
-        <div class="alt certa"><i>B</i>Pulpitis irreversible sintomática<em>71%</em></div>
-        <div class="alt"><i>C</i>Necrosis pulpar<em>9%</em></div>
-        <div class="alt"><i>D</i>Periodontitis apical crónica<em>6%</em></div>
-      </div>
+      <fieldset class="mock quiz">
+        <legend><span>Responde ahora: Endodoncia</span>El paciente relata dolor espontáneo, intenso y prolongado en el diente 36, que empeora al acostarse y persiste tras el estímulo térmico. El diagnóstico más probable es:</legend>
+        <label class="alt"><input type="radio" name="q0"><i>A</i>Pulpitis reversible</label>
+        <label class="alt ok"><input type="radio" name="q0"><i>B</i>Pulpitis irreversible sintomática</label>
+        <label class="alt"><input type="radio" name="q0"><i>C</i>Necrosis pulpar</label>
+        <label class="alt"><input type="radio" name="q0"><i>D</i>Periodontitis apical crónica</label>
+        <p class="exp" role="status"><span><b>Respuesta: B.</b> El dolor es espontáneo y continúa después del estímulo. En la pulpitis reversible es provocado y pasa enseguida.</span></p>
+      </fieldset>
     </div>
   </div>
+
+  <section id="desafio">
+    <div class="wrap">
+      <div class="cab">
+        <span class="tag">Desafío rápido</span>
+        <h2>¿Lo recuerdas?</h2>
+        <p>Tres preguntas más, sin registro. Elige una alternativa y mira la explicación al instante.</p>
+      </div>
+      <div class="desafio">
+        <fieldset class="quiz">
+          <legend><span>Anatomía dental</span>¿Cuántas raíces tiene normalmente el primer molar superior permanente?</legend>
+          <label class="alt"><input type="radio" name="q1"><i>A</i>Una</label>
+          <label class="alt"><input type="radio" name="q1"><i>B</i>Dos</label>
+          <label class="alt ok"><input type="radio" name="q1"><i>C</i>Tres</label>
+          <p class="exp" role="status"><span><b>Respuesta: C.</b> Son tres: dos vestibulares (mesial y distal) y una palatina.</span></p>
+        </fieldset>
+        <fieldset class="quiz">
+          <legend><span>Anestesiología</span>¿Qué nervio da sensibilidad a la pulpa de los molares inferiores?</legend>
+          <label class="alt"><input type="radio" name="q2"><i>A</i>Lingual</label>
+          <label class="alt ok"><input type="radio" name="q2"><i>B</i>Alveolar inferior</label>
+          <label class="alt"><input type="radio" name="q2"><i>C</i>Infraorbitario</label>
+          <p class="exp" role="status"><span><b>Respuesta: B.</b> El alveolar inferior recorre el conducto mandibular e inerva la pulpa de los dientes inferiores.</span></p>
+        </fieldset>
+        <fieldset class="quiz">
+          <legend><span>Cariología</span>¿Por debajo de qué pH, aproximadamente, empieza a desmineralizarse el esmalte?</legend>
+          <label class="alt ok"><input type="radio" name="q3"><i>A</i>5,5</label>
+          <label class="alt"><input type="radio" name="q3"><i>B</i>7,0</label>
+          <label class="alt"><input type="radio" name="q3"><i>C</i>8,5</label>
+          <p class="exp" role="status"><span><b>Respuesta: A.</b> El pH crítico del esmalte es de alrededor de 5,5. El de la dentina es más alto, cerca de 6,5.</span></p>
+        </fieldset>
+      </div>
+      <p class="chamada"><a class="btn pri" href="https://app.odontomemory.com.br/?lang=es#cadastro">Quiero más preguntas</a></p>
+    </div>
+  </section>
 
   <section id="recursos">
     <div class="wrap">
@@ -104,40 +136,6 @@
       <ul class="areas" aria-label="Áreas de la odontología">
         <li>Salud Colectiva</li><li>Estomatología y Patología Oral</li><li>Odontología Restauradora</li><li>Anatomía y Tallado Dental</li><li>Cirugía y Traumatología</li><li>Endodoncia</li><li>Farmacología y Anestesiología</li><li>Periodoncia</li><li>Prótesis</li><li>Odontopediatría</li><li>Ortodoncia</li><li>Radiología e Imagenología</li><li>Oclusión y TTM</li>
       </ul>
-    </div>
-  </section>
-
-  <section id="desafio">
-    <div class="wrap">
-      <div class="cab">
-        <span class="tag">Desafío rápido</span>
-        <h2>¿Lo recuerdas?</h2>
-        <p>Tres preguntas, sin registro. Elige una alternativa y mira la explicación al instante.</p>
-      </div>
-      <div class="desafio">
-        <fieldset class="quiz">
-          <legend><span>Anatomía dental</span>¿Cuántas raíces tiene normalmente el primer molar superior permanente?</legend>
-          <label class="alt"><input type="radio" name="q1"><i>A</i>Una</label>
-          <label class="alt"><input type="radio" name="q1"><i>B</i>Dos</label>
-          <label class="alt ok"><input type="radio" name="q1"><i>C</i>Tres</label>
-          <p class="exp" role="status"><span><b>Respuesta: C.</b> Son tres: dos vestibulares (mesial y distal) y una palatina.</span></p>
-        </fieldset>
-        <fieldset class="quiz">
-          <legend><span>Anestesiología</span>¿Qué nervio da sensibilidad a la pulpa de los molares inferiores?</legend>
-          <label class="alt"><input type="radio" name="q2"><i>A</i>Lingual</label>
-          <label class="alt ok"><input type="radio" name="q2"><i>B</i>Alveolar inferior</label>
-          <label class="alt"><input type="radio" name="q2"><i>C</i>Infraorbitario</label>
-          <p class="exp" role="status"><span><b>Respuesta: B.</b> El alveolar inferior recorre el conducto mandibular e inerva la pulpa de los dientes inferiores.</span></p>
-        </fieldset>
-        <fieldset class="quiz">
-          <legend><span>Cariología</span>¿Por debajo de qué pH, aproximadamente, empieza a desmineralizarse el esmalte?</legend>
-          <label class="alt ok"><input type="radio" name="q3"><i>A</i>5,5</label>
-          <label class="alt"><input type="radio" name="q3"><i>B</i>7,0</label>
-          <label class="alt"><input type="radio" name="q3"><i>C</i>8,5</label>
-          <p class="exp" role="status"><span><b>Respuesta: A.</b> El pH crítico del esmalte es de alrededor de 5,5. El de la dentina es más alto, cerca de 6,5.</span></p>
-        </fieldset>
-      </div>
-      <p class="chamada"><a class="btn pri" href="https://app.odontomemory.com.br/?lang=es#cadastro">Quiero más preguntas</a></p>
     </div>
   </section>
 
@@ -234,6 +232,9 @@
       <a class="btn pri" href="https://app.odontomemory.com.br/?lang=es#cadastro">Crear mi cuenta</a>
     </div>
   </section>
+
+  <!-- só no celular: acompanha a rolagem depois que o botão do topo sai da tela -->
+  <div class="fixo"><a class="btn pri" href="https://app.odontomemory.com.br/?lang=es#cadastro"><span>Probar 14 días gratis</span></a></div>
 </main>
 
 <footer>
