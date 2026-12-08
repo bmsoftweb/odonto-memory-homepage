@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.1.8 — 08/12/2026
+- Páginas em inglês e espanhol: o aviso de que a assinatura só estava disponível no Brasil e com CPF deu lugar à forma de pagamento atual (cartão de crédito na página do Stripe, em reais).
+
 ## 0.1.7 — 08/12/2026
 - Política de privacidade atualizada: a cobrança passou do Asaas para o Stripe, e o CPF não é mais guardado pelo ODONTOmemory em novas compras.
 
