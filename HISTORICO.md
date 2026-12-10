@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.1.10 — 10/12/2026
+- Teste grátis de 7 dias no lugar de 14, nas páginas em português, inglês e espanhol.
+
 ## 0.1.9 — 08/12/2026
 - A questão do topo, a mesma do anúncio, agora pode ser respondida na própria página, com a explicação na hora.
 - O "Desafio rápido" subiu para logo depois do topo.
